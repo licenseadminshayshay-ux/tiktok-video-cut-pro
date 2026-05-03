@@ -13,9 +13,13 @@
     <img src="https://img.shields.io/badge/⬇️ Download-App-6C63FF?style=for-the-badge&logo=github&logoColor=white" alt="Download">
   </a>
   &nbsp;
+    <a href="https://github.com/licenseadminshayshay-ux/tiktok-video-cut-pro/releases">
   <img src="https://img.shields.io/badge/Platform-macOS%20%7C%20Windows-lightgrey?style=for-the-badge" alt="Platform">
+    </a>
   &nbsp;
+    <a href="https://github.com/licenseadminshayshay-ux/tiktok-video-cut-pro/releases">
   <img src="https://img.shields.io/badge/AI-Gemini%20Powered-blue?style=for-the-badge&logo=google" alt="AI">
+    </a>
 </p>
 
 ---
