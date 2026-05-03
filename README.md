@@ -23,6 +23,26 @@
 </p>
 
 ---
+## 📦 Cài đặt
+
+### 🍎 macOS
+
+1. Kéo app vào thư mục `/Applications`
+2. Mở Terminal (`⌘ Space` → gõ **Terminal**)
+3. Chạy lệnh:
+
+```bash
+xattr -cr /Applications/Tiktok\ Video\ Cut\ Pro.app
+```
+
+### 🪟 Windows
+
+1. Tải file `.exe` từ trang [Releases](https://github.com/licenseadminshayshay-ux/tiktok-video-cut-pro/releases)
+2. Mở trực tiếp để sử dụng
+3. Nếu bị cảnh báo Windows Defender → chọn **More info** → **Run anyway**
+
+---
+
 
 ## ✨ Tính năng nổi bật
 
@@ -101,25 +121,6 @@ Chuẩn hóa quy trình dựng video với hệ thống template.
 
 ---
 
-## 📦 Cài đặt
-
-### 🍎 macOS
-
-1. Kéo app vào thư mục `/Applications`
-2. Mở Terminal (`⌘ Space` → gõ **Terminal**)
-3. Chạy lệnh:
-
-```bash
-xattr -cr /Applications/Tiktok\ Video\ Cut\ Pro.app
-```
-
-### 🪟 Windows
-
-1. Tải file `.exe` từ trang [Releases](https://github.com/licenseadminshayshay-ux/tiktok-video-cut-pro/releases)
-2. Mở trực tiếp để sử dụng
-3. Nếu bị cảnh báo Windows Defender → chọn **More info** → **Run anyway**
-
----
 
 ## 🚀 Cách dùng nhanh
 
